@@ -17,4 +17,4 @@ An interactive Excel dashboard designed to analyze retail sales performance, ide
 * **Data Cleaning & Transformation** (Handling missing values, formatting currencies)
 * **Advanced Formulas** (Averages, calculated fields for order values)
 * **Data Visualization** (Pivot Tables, Donut Charts, Bar Charts, and Trend Lines)
-*
+
